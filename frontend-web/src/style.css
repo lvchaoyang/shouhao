@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* ==========================================
+   收好 — Design Tokens
+   温暖极简 · Paper & Warmth
+   ========================================== */
+
+@theme {
+  /* Colors — warm-tinted, paper-like */
+  --color-ink:        #1C1917;
+  --color-ink-soft:   #44403C;
+  --color-ink-muted:  #78716C;
+  --color-ink-faint:  #A8A29E;
+  --color-paper:      #FAFAF9;
+  --color-surface:    #FFFFFF;
+  --color-warm-bg:    #F5F0EB;
+  --color-divider:    #E7E5E4;
+  --color-hairline:   #F0EFED;
+
+  /* Accent — warm amber */
+  --color-accent:        #D97706;
+  --color-accent-soft:   #F59E0B;
+  --color-accent-muted:  #FDE68A;
+  --color-accent-surface:#FFFBEB;
+  --color-accent-dark:   #B45309;
+
+  /* Success */
+  --color-success:       #059669;
+  --color-success-bg:    #ECFDF5;
+
+  /* Font */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+
+  /* Easing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ==========================================
+   Base Styles
+   ========================================== */
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+#app {
+  height: 100%;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 0; }
+
+/* Focus visible for a11y */
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

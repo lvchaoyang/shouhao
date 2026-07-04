@@ -1,0 +1,9 @@
+{
+  "name": "shouhao-miniapp",
+  "version": "0.1.0",
+  "description": "收好 微信小程序",
+  "main": "main.js",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {}
+}
